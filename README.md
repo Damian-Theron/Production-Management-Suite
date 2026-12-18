@@ -6,7 +6,7 @@
 Small businesses often use separate spreadsheets and tools to manage day-to-day operations. Production Management Suite explores a single workspace that connects these processes. Its current reference scenario is a custom-products business involving 3D printing and Cricut production.
 
 ## Explore the demonstration
-1. Download `index.html` and open it in a modern browser.
+1. Download `Production Management Suite.html` and open it in a modern browser.
 2. Explore costing, quotations, orders, inventory, production planning and reports.
 3. Use the **Demo Data** control to restore fictional sample records when needed.
 4. Use fictional information only. Data is stored in your browser and may be lost when browser data is cleared.
