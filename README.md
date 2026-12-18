@@ -1,6 +1,6 @@
 # Production Management Suite | Prototype
 
-**A Business Management Concept for emerging entrepreneurs, connecting costing, customers, quotations, orders, production, inventory and financial reporting.**
+**A Business Management Concept for emerging DIY Entrepreneurs, connecting costing, customers, quotations, orders, production, inventory and financial reporting.**
 
 ## The idea
 Small businesses often use separate spreadsheets and tools to manage day-to-day operations. Production Management Suite explores a single workspace that connects these processes. Its current reference scenario is a custom-products business involving 3D printing and Cricut production.
