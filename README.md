@@ -1,4 +1,4 @@
-# Production Management Suite | Portfolio Prototype
+# Production Management Suite | Prototype
 
 **An integrated business management concept for emerging entrepreneurs, connecting costing, customers, quotations, orders, production, inventory and financial reporting.**
 
