@@ -21,6 +21,10 @@ The project demonstrates how business analysis, operational planning and systems
 
 ![Quotations & Orders](<screenshots/Quotations & Orders.png>)
 
+### Report Centre
+
+![Report Centre](screenshots/Report%20Centre.png)
+
 
 ## The Idea
 
