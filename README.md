@@ -8,7 +8,11 @@ Inspired by the practical challenges of running a custom-products business, it b
 
 The project demonstrates how business analysis, operational planning and systems thinking can transform everyday business challenges into practical solutions.
 
----
+## Application Preview
+
+### Business Overview
+
+![Production Management Suite Business Overview](screenshots/business-overview.png)
 
 ## The Idea
 
