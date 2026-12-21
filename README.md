@@ -11,12 +11,12 @@ The project demonstrates how business analysis, operational planning and systems
 ## Application Preview
 
 ### Business Overview
+![Business Overview](screenshots/Business%20Overview.png)
 
-![Production Management Suite Business Overview](screenshots/business-overview.png)
+### Quote & Cost Calculator
 
-### Quote and Costing Calculator
+![Quote & Cost Calculator](screenshots/Quote%20%26%20Cost%20Calculator.png)
 
-![Quote and Costing Calculator](screenshots/Quote%20and%20Costing%20Calculator.png)
 
 ## The Idea
 
