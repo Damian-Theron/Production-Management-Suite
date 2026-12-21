@@ -14,6 +14,10 @@ The project demonstrates how business analysis, operational planning and systems
 
 ![Production Management Suite Business Overview](screenshots/business-overview.png)
 
+### Quote and Costing Calculator
+
+![Quote and Costing Calculator](screenshots/Quote%20and%20Costing%20Calculator.png)
+
 ## The Idea
 
 Starting a business can be overwhelming, especially for first-time entrepreneurs who have the passion, creativity and skills to develop products but may lack formal business training or experience.
